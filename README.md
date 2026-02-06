@@ -19,8 +19,8 @@ The demo is intentionally limited and meant for educational and evaluation purpo
 ## Full version
 The complete tool, including the executable and full features, is available here:
 
-👉 Gumroad: https://guidsprite.gumroad.com  
-👉 itch.io: https://guidsprite.itch.io
+👉 Gumroad: [https://guidosprite.gumroad.com/)](https://guidosprite.gumroad.com/)  
+👉 itch.io: [https://guidsprite.itch.io/](https://guidosprite.itch.io/)
 
 ## Author
 Created by **Guido Caminiti** (GuidoSprite).
